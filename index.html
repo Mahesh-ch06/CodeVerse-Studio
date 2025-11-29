@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>CodeVerse Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Pinterest domain verification -->
+    <meta name="p:domain_verify" content="aae7fa043a99f9983983d73f580cafa4" />
+    <style>
+      :root {
+        --bg: #fffdf7;
+        --ink: #1a1917;
+        --accent: #f4b942;
+        --accent-dark: #e08c1e;
+        --shadow: #0f0f0f;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        font-family: "DM Sans", "Segoe UI", system-ui, sans-serif;
+        color: var(--ink);
+      }
+      .outer {
+        min-height: 100vh;
+        padding: 48px 16px;
+        background: radial-gradient(circle at top right, #fff2d4 0%, var(--bg) 50%);
+      }
+      .card {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #fff;
+        border: 2px solid var(--ink);
+        border-radius: 40px;
+        padding: 56px 48px;
+        box-shadow: 18px 18px 0 var(--shadow);
+        position: relative;
+        overflow: hidden;
+      }
+      .doodle {
+        position: absolute;
+        font-size: 48px;
+        opacity: 0.1;
+      }
+      .doodle.one {
+        top: 24px;
+        left: 32px;
+        transform: rotate(-8deg);
+      }
+      .doodle.two {
+        bottom: 40px;
+        right: 30px;
+        transform: rotate(12deg);
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 24px;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        background: var(--bg);
+        font-family: "Shadows Into Light", "Comic Neue", cursive;
+        font-size: 1.3rem;
+        box-shadow: 6px 6px 0 var(--shadow);
+      }
+      h1 {
+        font-size: 2.6rem;
+        margin: 24px 0 12px;
+      }
+      p {
+        font-size: 1.05rem;
+        line-height: 1.65;
+        color: #4a4a4a;
+        margin: 12px 0;
+      }
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        font-weight: 700;
+        font-size: 0.88rem;
+        color: var(--ink);
+        background: var(--accent);
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        padding: 16px 48px;
+        box-shadow: 10px 10px 0 var(--shadow);
+        text-decoration: none;
+        margin-top: 28px;
+      }
+      .cta:hover {
+        background: var(--accent-dark);
+      }
+      .footer {
+        margin-top: 36px;
+        font-size: 0.9rem;
+        color: #7a7a7a;
+      }
+      @media (max-width: 600px) {
+        .card {
+          padding: 38px 28px;
+          border-radius: 30px;
+        }
+        h1 {
+          font-size: 2.1rem;
+        }
+        .cta {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="outer">
+      <div class="card">
+        <div class="doodle one">✦</div>
+        <div class="doodle two">✨</div>
+
+        <span class="badge">CodeVerse Studio</span>
+        <h1>Domain Verified</h1>
+        <p>
+          The Pinterest verification tag has been embedded using our signature notebook aesthetic—
+          cream paper, bold ink lines, and friendly doodles. You’re all set to keep building the
+          CodeVerse universe with consistent branding across web, email, and admin spaces.
+        </p>
+        <p>
+          Need changes to this layout or want to reuse the theme elsewhere? Just swap the copy,
+          plug in your latest CTAs, and carry on.
+        </p>
+
+        <a class="cta" href="https://code-verse-studio.vercel.app/">Visit the live site</a>
+
+        <div class="footer">
+          © 2025 CodeVerse Studio · Made with Supabase, Vercel, and playful pixels
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
